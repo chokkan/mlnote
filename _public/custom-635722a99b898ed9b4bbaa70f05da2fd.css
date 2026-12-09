@@ -1,0 +1,6 @@
+/* KaTeX adds an (empty) equation-number tag to numbered environments such as
+   align and gather. MyST shows equation numbers by itself, and the tag sticks
+   out 2px to the right, which makes a horizontal scrollbar appear. */
+.katex-display .tag {
+  display: none;
+}

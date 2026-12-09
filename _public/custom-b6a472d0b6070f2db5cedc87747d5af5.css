@@ -1,0 +1,19 @@
+/* KaTeX adds an (empty) equation-number tag to numbered environments such as
+   align and gather. MyST shows equation numbers by itself, and the tag sticks
+   out 2px to the right, which makes a horizontal scrollbar appear. */
+.katex-display .tag {
+  display: none;
+}
+
+/* Margin notes ({margin}) in notebooks: myst-theme places a notebook cell in the
+   body column only, so a margin note (which has zero height on wide screens)
+   ends up drawn over the following text. Make the cell a subgrid of the
+   article so that margin notes go to the right margin as on Markdown pages. */
+.article-grid > .myst-jp-nb-block {
+  display: grid;
+  grid-column: screen;
+  grid-template-columns: subgrid;
+}
+.myst-jp-nb-block > :not([class*="col-"]) {
+  grid-column: body;
+}

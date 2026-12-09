@@ -1,0 +1,47 @@
+/* KaTeX adds an (empty) equation-number tag to numbered environments such as
+   align and gather. MyST shows equation numbers by itself, and the tag sticks
+   out 2px to the right, which makes a horizontal scrollbar appear. */
+.katex-display .tag {
+  display: none;
+}
+
+/* Margin notes ({margin}) in notebooks: myst-theme renders a margin note with
+   zero height on wide screens, expecting it to sit in the margin column of the
+   article grid. A notebook cell, however, is placed only in the body column, so
+   the note ends up drawn over the following text. Float the notes into the
+   right margin instead; `clear: right` stacks consecutive notes in a cell.
+   The last note of a cell may hang down beside the following cells (as in
+   Jupyter Book 1) instead of stretching the cell and leaving blank space.
+   Notes that would collide must therefore be placed in the same cell. */
+@media (min-width: 1024px) {
+  .myst-jp-nb-block > aside.myst-aside {
+    float: right;
+    clear: right;
+    height: auto;
+    width: 40%;
+    margin-right: calc(-40% - 2rem);
+  }
+  .myst-jp-nb-block > aside.myst-aside:not(:has(~ aside.myst-aside)) {
+    margin-bottom: -9999px;
+  }
+}
+
+/* "Open in Colab / Studio Lab" icons added by tools/launch-links.js, styled
+   like the GitHub icon next to them. */
+.mlnote-launch-links {
+  display: inline-flex;
+  gap: 0.25rem;
+  vertical-align: bottom;
+}
+.mlnote-launch-links a {
+  display: flex;
+}
+.mlnote-launch-links img {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  opacity: 0.6;
+}
+.mlnote-launch-links a:hover img {
+  opacity: 1;
+}

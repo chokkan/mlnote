@@ -1,3 +1,7 @@
+---
+numbering: false
+---
+
 # 参考文献・謝辞
 
 ## 書籍
@@ -23,8 +27,15 @@
 + 八谷 大岳. 2020. [ゼロからつくるPython機械学習プログラミング入門](https://www.amazon.co.jp/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E3%81%A4%E3%81%8F%E3%82%8BPython%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E5%85%A5%E9%96%80-KS%E6%83%85%E5%A0%B1%E7%A7%91%E5%AD%A6%E5%B0%82%E9%96%80%E6%9B%B8-%E5%85%AB%E8%B0%B7-%E5%A4%A7%E5%B2%B3/dp/406520612X). 講談社.
 
 ## 参考文献
-```{bibliography}
-```
+
+機械学習帳の各章で引用している文献です（文献の詳細はこのページの末尾、および各章の末尾に掲載しています）。
+
++ 重回帰: {cite:t}`OLS`
++ 勾配法によるパラメータ推定: {cite:t}`SGD`, {cite:t}`Strang:19`
++ ニューラルネットワーク (1): {cite:t}`Nielsen:19`
++ サポートベクトルマシン: {cite:t}`SVM`
++ 非階層的クラスタリング: {cite:t}`Allport:36`, {cite:t}`Cattell:43`, {cite:t}`Norman:63`, {cite:t}`Goldberg:82`, {cite:t}`Goldberg:92`, {cite:t}`Kojio:12`, {cite:t}`Lo:17`, {cite:t}`Mahajan:12`, {cite:t}`Lloyd:82`, {cite:t}`MacQueen:67`
++ 主成分分析 (2): {cite:t}`Dasgupta:08`
 
 ## ウェブサイト
 

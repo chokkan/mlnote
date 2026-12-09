@@ -1,3 +1,7 @@
+---
+numbering: false
+---
+
 # 表記
 
 $\def\bm{\boldsymbol}$機械学習帳では，以下の数学の記法を採用しています．

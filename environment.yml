@@ -14,6 +14,9 @@ dependencies:
   - jax
   - jinja2
   - openpyxl
+  - requests
+  - setuptools
   - pip
   - pip:
     - schemdraw
+    - japanize-matplotlib

@@ -8,3 +8,7 @@ tensorflow
 jax
 schemdraw
 jinja2
+openpyxl
+requests
+setuptools
+japanize-matplotlib

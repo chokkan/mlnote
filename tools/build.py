@@ -6,7 +6,7 @@ Run this script at the root of the repository:
     python tools/build.py
 
 The HTML files are written to _build/html, which can be published to
-GitHub Pages by tools/upload.sh. The notebooks are not executed; they are
+GitHub Pages by tools/upload.py. The notebooks are not executed; they are
 rendered with the outputs stored in them.
 """
 import os

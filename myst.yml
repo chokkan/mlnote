@@ -7,7 +7,7 @@ project:
   authors:
     - name: 岡崎 直観 (Naoaki Okazaki)
       url: https://www.chokkan.org/
-  copyright: 2020-2024 by 岡崎 直観 (Naoaki Okazaki), クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際 (CC BY-NC-ND 4.0)
+  copyright: 2020-2026 by 岡崎 直観 (Naoaki Okazaki), クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際 (CC BY-NC-ND 4.0)
   license:
     content: CC-BY-NC-ND-4.0
     code: MIT
@@ -25,6 +25,9 @@ project:
       ref: main
   bibliography:
     - references.bib
+  # Badges to open each notebook in Google Colab / SageMaker Studio Lab.
+  plugins:
+    - tools/launch-badges.mjs
   math:
     '\bm': '\boldsymbol{#1}'
   # Number chapters continuously (1, 2, ...) and their sections (1.1, 1.1.1), as in Jupyter Book 1.
@@ -73,4 +76,4 @@ site:
     hide_authors: true
   parts:
     footer: |
-      © Copyright 2020-2024 by 岡崎 直観 (Naoaki Okazaki). この作品は[クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際 ライセンス](http://creativecommons.org/licenses/by-nc-nd/4.0/)の下に提供されています。ただし、作品中のコードセル部分は[MITライセンス](https://opensource.org/licenses/MIT)の下に提供されています。
+      © Copyright 2020-2026 by 岡崎 直観 (Naoaki Okazaki). この作品は[クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際 ライセンス](http://creativecommons.org/licenses/by-nc-nd/4.0/)の下に提供されています。ただし、作品中のコードセル部分は[MITライセンス](https://opensource.org/licenses/MIT)の下に提供されています。

@@ -9,9 +9,11 @@
 機械学習帳は[Jupyter Book](https://jupyterbook.org/) 2（[MyST](https://mystmd.org/)）でビルドしています。設定は`myst.yml`にあります。ノートブックはビルド時に実行されず、保存されている出力がそのまま表示されます。
 
 ```bash
-pip install "jupyter-book>=2"
+pip install "jupyter-book>=2" ghp-import
 python tools/build.py   # _build/html にHTMLを出力
-tools/upload.sh         # GitHub Pagesに公開（ghp-importが必要）
+python tools/upload.py  # gh-pagesブランチにコミットしてGitHub Pagesに公開
 ```
+
+どちらのスクリプトもWindows・macOS・Linuxで同じように動きます。`python tools/upload.py --no-push`とすると、pushせずにローカルの`gh-pages`ブランチだけを更新します。
 
 執筆中のプレビューには`jupyter-book start`が便利です。

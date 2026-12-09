@@ -25,3 +25,25 @@
     margin-bottom: -9999px;
   }
 }
+
+/* "Open in Colab / Studio Lab" badges (tools/launch-badges.mjs): show them on
+   the left of the notebook toolbar with the "Launch Kernel" button, instead
+   of taking a line of their own. The toolbar is 56px high including its 14px
+   bottom padding, and lets clicks through except on the button itself.
+   (The theme forces margin-top: 0 on these elements, hence `top`.) */
+.myst-jp-nb-toolbar ~ .mlnote-launch-badges {
+  position: relative;
+  top: -56px;
+  height: 42px;
+  margin-bottom: -42px;
+}
+.myst-jp-nb-toolbar ~ .mlnote-launch-badges > p {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 100%;
+  margin: 0;
+}
+.myst-jp-nb-toolbar ~ .mlnote-launch-badges img {
+  margin: 0;
+}
